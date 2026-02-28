@@ -1,0 +1,14 @@
+<p>
+    <a href="{% url 'learning_logs:index' %}">Learning Log</a>
+</p>
+<p>
+    <a href="{% url 'learning_logs:topics' %}">Topics</a>
+</p>
+{% if user.is_authenticated %}
+    Hello, {{ user.username }}!
+{% else %}
+    <p>
+        <a href="{% url 'learning_logs:login' %}">Login</a>
+    </p>
+{% endif %}
+{% block content %}{% endblock content %}

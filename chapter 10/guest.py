@@ -1,0 +1,7 @@
+name = input("What is your name? ")
+
+with open("guest.txt", "w") as file:
+    file.write(name)
+
+print(f"Thanks, {name}! Your name has been saved to guest.txt")
+
